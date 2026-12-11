@@ -1,0 +1,5 @@
+.borrow{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:center}
+#cover{margin:auto;transition:transform .4s}
+#cover.pop{transform:scale(1.08) rotate(-3deg)}
+input.bad,select.bad{border:2px solid #a32020}
+@media(max-width:700px){.borrow{grid-template-columns:1fr}}

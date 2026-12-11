@@ -1,0 +1,5 @@
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact img{margin:auto;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+textarea:focus,input:focus{outline:3px solid var(--gold)}
+@media(max-width:700px){.contact{grid-template-columns:1fr}}

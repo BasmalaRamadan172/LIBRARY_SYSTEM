@@ -1,0 +1,7 @@
+tr{transition:background .3s}
+tr:hover td{background:#f3e6cc}
+.card{transition:transform .3s,box-shadow .3s}
+.card:hover{transform:scale(1.05);box-shadow:0 8px 20px #4a342644}
+section{padding:4px 12px;border-radius:8px;transition:background .6s}
+section.active{background:#f3e6cc}
+#up{position:fixed;left:20px;bottom:20px}

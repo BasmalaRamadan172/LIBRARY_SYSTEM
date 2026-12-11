@@ -1,0 +1,4 @@
+.book{transition:transform .3s}
+.book:hover{transform:translateY(-8px)}
+#search{border:2px solid var(--gold);margin-top:10px}
+.book.hide{display:none}

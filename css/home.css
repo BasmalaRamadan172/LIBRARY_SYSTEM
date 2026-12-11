@@ -1,0 +1,7 @@
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.hero>div{animation:enter 1s ease both}
+.hero img{animation:rise 1.4s .3s ease both}
+#today{color:var(--main);font-weight:700}
+@keyframes enter{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
